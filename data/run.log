@@ -17,29 +17,29 @@ Starting login process...
 🎟️ 연금복권 720+ 당첨 결과 확인 및 자동 매칭 시작
 ============================================================
 🌐 네이버 검색을 통해 최신 연금복권 720+ 당첨 번호를 조회합니다...
-🎯 최신 회차: 342회 (naver_search)
-   1등 번호: 4조 0 5 1 1 3 1
-   보너스 번호: 각조 8 5 7 3 3 2
-   추첨 일자: 2026-11-19
+🎯 최신 회차: 343회 (naver_search)
+   1등 번호: 1조 5 7 4 1 6 9
+   보너스 번호: 각조 1 5 2 4 4 8
+   추첨 일자: 2026-11-26
 
-⚠️ 342회 연금복권 구매 번호 내역을 찾지 못했습니다.
+⚠️ 343회 연금복권 구매 번호 내역을 찾지 못했습니다.
 📨 텔레그램 메시지 전송 성공!
 
 ============================================================
 🎰 로또 6/45 당첨 결과 확인 및 자동 매칭 시작
 ============================================================
 🌐 네이버 검색을 통해 최신 로또 당첨 번호를 조회합니다...
-🎯 최신 회차: 1251회 (naver_search)
-   당첨 번호: 14 18 19 29 40 45 + 보너스: 01
-   추첨 일자: 2026-11-21
-   1등 당첨금: 2,068,843,286원
+🎯 최신 회차: 1252회 (naver_search)
+   당첨 번호: 09 19 23 28 33 44 + 보너스: 43
+   추첨 일자: 2026-11-28
+   1등 당첨금: 1,759,099,758원
 
-📋 1251회 구매 번호 대조 중... (5게임)
-  [A] 🌌 우주 황금 밸런스: 낙첨 (일치: 1개)
-  [B] 🔥 역대 최빈출 집중: 🎉 5등 당첨! (일치: 3개, 5,000원)
-  [C] ⚡ 주기 반등 콜드 조합: 낙첨 (일치: 0개)
-  [D] 📐 수학적 황금비 조화: 낙첨 (일치: 2개)
-  [E] 🍀 카오스 우주 에너지: 낙첨 (일치: 1개)
+📋 1252회 구매 번호 대조 중... (5게임)
+  [A] 🌌 우주 황금 밸런스: 낙첨 (일치: 0개)
+  [B] 🔥 역대 최빈출 집중: 낙첨 (일치: 0개)
+  [C] ⚡ 주기 반등 콜드 조합: 낙첨 (일치: 1개)
+  [D] 📐 수학적 황금비 조화: 낙첨 (일치: 0개)
+  [E] 🍀 카오스 우주 에너지: 낙첨 (일치: 0개)
 
 📬 텔레그램 로또645 결과 리포트 전송 중...
 📨 텔레그램 메시지 전송 성공!
@@ -65,7 +65,7 @@ Starting login process...
 원
 💰 현재 예치금 잔액: 20,000원
 🛒 현재 구매가능 금액: 20,000원
-🎯 금주 잔여 구매 필요 금액: ₩10,000 (연금 ₩10,000 + 로또 ₩0)
+🎯 금주 잔여 구매 필요 금액: ₩15,000 (연금 ₩10,000 + 로또 ₩5,000)
 ⚙️ 자동충전 기준: 잔액 ₩10,000 미만 또는 구매 필요 금액 미만 시 ₩30,000 충전
 ✅ 구매 잔액 충분: ₩20,000
 
@@ -79,17 +79,17 @@ Call log:
   - navigating to "https://el.dhlottery.co.kr/game_mobile/pension720/game.jsp", waiting until "commit"
 
   연금복권 모바일 구매 페이지 접속 시도: http://el.dhlottery.co.kr/game_mobile/pension720/game.jsp
-  ⚠️ http://el.dhlottery.co.kr/game_mobile/pension720/game.jsp 접속 특이사항: Page.goto: net::ERR_CONNECTION_REFUSED at http://el.dhlottery.co.kr/game_mobile/pension720/game.jsp
+  ⚠️ http://el.dhlottery.co.kr/game_mobile/pension720/game.jsp 접속 특이사항: Page.goto: Timeout 45000ms exceeded.
 Call log:
   - navigating to "http://el.dhlottery.co.kr/game_mobile/pension720/game.jsp", waiting until "commit"
 
   연금복권 모바일 구매 페이지 접속 시도: https://m.dhlottery.co.kr/game_mobile/pension720/game.jsp
-  ⚠️ https://m.dhlottery.co.kr/game_mobile/pension720/game.jsp 접속 특이사항: Page.goto: Navigation to "https://m.dhlottery.co.kr/game_mobile/pension720/game.jsp" is interrupted by another navigation to "chrome-error://chromewebdata/"
+  ⚠️ https://m.dhlottery.co.kr/game_mobile/pension720/game.jsp 접속 특이사항: Page.goto: Timeout 45000ms exceeded.
 Call log:
   - navigating to "https://m.dhlottery.co.kr/game_mobile/pension720/game.jsp", waiting until "commit"
 
   연금복권 모바일 구매 페이지 접속 시도: http://m.dhlottery.co.kr/game_mobile/pension720/game.jsp
-  ⚠️ http://m.dhlottery.co.kr/game_mobile/pension720/game.jsp 접속 특이사항: Page.goto: Navigation to "http://m.dhlottery.co.kr/game_mobile/pension720/game.jsp" is interrupted by another navigation to "https://m.dhlottery.co.kr/game_mobile/pension720/game.jsp"
+  ⚠️ http://m.dhlottery.co.kr/game_mobile/pension720/game.jsp 접속 특이사항: Page.goto: Timeout 45000ms exceeded.
 Call log:
   - navigating to "http://m.dhlottery.co.kr/game_mobile/pension720/game.jsp", waiting until "commit"
 
@@ -101,22 +101,65 @@ Call log:
 ❌ 연금복권 720+ 구매 실패: 연금복권 720+ 구매 페이지 접속 실패
 
 ==================================================
-⏭️ 로또 6/45 제 1252회는 이미 5게임 구매 완료되어 중복 구매를 건너뜁니다.
+🎫 로또 6/45 제 1253회 구매 중...
 ==================================================
+
+🔮 우주의 기운 최고 당첨률 5개 번호 조합 생성 중...
+  ✨ 우주의 기운 5대 특화 전략 조합 생성 완료:
+  [A] 🌌 우주 황금 밸런스: 01 11 19 27 32 38
+  [B] 🔥 역대 최빈출 집중: 01 04 11 34 42 43
+  [C] ⚡ 주기 반등 콜드 조합: 03 11 16 22 28 33
+  [D] 📐 수학적 황금비 조화: 03 12 15 34 43 45
+  [E] 🍀 카오스 우주 에너지: 04 05 11 24 42 43
+⏰ 현재 시간: 2026-11-30 12:07:23 (KST, 월요일)
+✅ 구매 가능 시간입니다!
+  로또645 페이지 이동 중...
+  ⚠️ 페이지 로드 실패, 재시도... (Page.goto: Timeout 90000ms exceeded.
+Call log:
+  -)
+  재시도 1/2...
+  페이지 로드 완료
+✅ 로또 6/45 페이지 로드 완료
+🎯 로또 6/45 구매 대상 회차: 1253회
+
+수동 번호 선택 중... (5게임)
+  게임 [A] 🌌 우주 황금 밸런스: 01 11 19 27 32 38
+  ✅ [A] 추가 완료
+  게임 [B] 🔥 역대 최빈출 집중: 01 04 11 34 42 43
+  ✅ [B] 추가 완료
+  게임 [C] ⚡ 주기 반등 콜드 조합: 03 11 16 22 28 33
+  ✅ [C] 추가 완료
+  게임 [D] 📐 수학적 황금비 조화: 03 12 15 34 43 45
+  ✅ [D] 추가 완료
+  게임 [E] 🍀 카오스 우주 에너지: 04 05 11 24 42 43
+  ✅ [E] 추가 완료
+✅ 구매 전 번호 추출 성공: 5세트
+🛒 구매 버튼 클릭...
+✅ 구매 확인 팝업에서 확인 클릭...
+⏳ 구매 처리 대기 중...
+📸 구매 후 스크린샷 저장: debug_lotto645_after_purchase.png
+📄 구매 후 HTML 저장: debug_lotto645_after_purchase.html
+ℹ️ 구매 완료 레이어 미감지 -> 마이페이지 구매 내역에서 검증 진행
+
+🔍 구매 내역 최종 검증 및 번호 추출 중...
+  📝 구매 완료 확인: 사전 추출된 번호 조합 사용
+
+✅ Lotto 6/45: 구매 완료! (5게임, ₩5,000)
+  ✨ 근거: 구매 승인 완료 및 번호 조합 매핑 완료
+💾 구매 정보가 저장되었습니다: /home/runner/work/zirotto/zirotto/data/purchased_lotto.json (1253회, 5게임)
+
+📋 구매한 번호 조합:
+  [A] 🌌 우주 황금 밸런스: 01 11 19 27 32 38
+  [B] 🔥 역대 최빈출 집중: 01 04 11 34 42 43
+  [C] ⚡ 주기 반등 콜드 조합: 03 11 16 22 28 33
+  [D] 📐 수학적 황금비 조화: 03 12 15 34 43 45
+  [E] 🍀 카오스 우주 에너지: 04 05 11 24 42 43
+📨 텔레그램 메시지 전송 성공!
+✅ 로또 6/45 구매 완료! (5게임, ₩5,000)
 
 ==================================================
 💰 구매 완료 후 최종 잔액 확인 중...
 ==================================================
-🔍 마이페이지로 이동 중...
-⚠️ 잔액 조회 실패: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.dhlottery.co.kr/mypage/home", waiting until "domcontentloaded"
-
-⚠️ 재로그인 실패: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://www.dhlottery.co.kr/main", waiting until "domcontentloaded"
-
-🔄 잔액 조회 재시도 2/3
 🔍 마이페이지로 이동 중...
 ⏳ 페이지 로딩 대기 중...
 📸 스크린샷 저장: debug_mypage.png
@@ -124,15 +167,15 @@ Call log:
 📍 현재 URL: https://www.dhlottery.co.kr/mypage/home
 🔍 잔액 요소를 찾는 중...
 🔍 시도 중: #totalAmt
-✅ 찾음: #totalAmt = '20,000'
-💰 예치금 텍스트: 20,000
+✅ 찾음: #totalAmt = '15,000'
+💰 예치금 텍스트: 15,000
 🔍 시도 중: #divCrntEntrsAmt
-✅ 찾음: #divCrntEntrsAmt = '20,000
+✅ 찾음: #divCrntEntrsAmt = '15,000
 원'
-🛒 구매가능 텍스트: 20,000
+🛒 구매가능 텍스트: 15,000
 원
-💰 최종 예치금 잔액: 20,000원
-🛒 최종 구매가능: 20,000원
+💰 최종 예치금 잔액: 15,000원
+🛒 최종 구매가능: 15,000원
 📨 텔레그램 메시지 전송 성공!
 
 ==================================================
